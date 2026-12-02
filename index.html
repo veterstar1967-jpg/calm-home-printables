@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calm Home Printables — Original Printable Planners &amp; Budget Trackers by Sergii Vitrovyi</title>
+  <meta name="description" content="Official portfolio of Calm Home Printables by independent designer Sergii Vitrovyi. Original printable planners, simple budget trackers, seasonal checklists, and home reset PDFs." />
+  <style>
+    :root {
+      --bg-warm: #FAF8F3;
+      --bg-sand: #F2EFE6;
+      --surface: #FFFFFF;
+      --pine: #1E3F31;
+      --pine-mid: #2C5543;
+      --pine-tint: #E9EFEA;
+      --ink: #242826;
+      --muted: #5F6662;
+      --line: #D7D2C5;
+      --line-light: #E9E5DB;
+      --shadow-sm: 0 8px 24px rgba(30, 63, 49, 0.06);
+      --shadow-md: 0 18px 44px rgba(30, 63, 49, 0.10);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg-warm);
+      color: var(--ink);
+      font-family: "Segoe UI", "Calibri", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    .hero-grid > *,
+    .bundle-top > *,
+    .single-grid > *,
+    .verification-card > *,
+    .gallery-4 > *,
+    .roadmap-grid > *,
+    .pillars-grid > * {
+      min-width: 0;
+    }
+
+    a {
+      color: var(--pine);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 243, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 16px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: var(--pine);
+      color: #FAF8F3;
+      font-family: "Georgia", serif;
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: "Georgia", serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--pine);
+      line-height: 1.15;
+    }
+
+    .brand-by {
+      display: block;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--pine);
+    }
+
+    .nav-pill {
+      background: var(--pine);
+      color: #FAF8F3 !important;
+      padding: 8px 16px;
+      border-radius: 999px;
+    }
+
+    .nav-pill:hover {
+      background: var(--pine-mid);
+    }
+
+    /* Hero Header */
+    .hero {
+      padding: 64px 0 52px;
+      border-bottom: 1px solid var(--line-light);
+      background:
+        radial-gradient(circle at 88% 18%, rgba(44, 85, 67, 0.08) 0%, rgba(44, 85, 67, 0) 48%),
+        linear-gradient(180deg, #FAF8F3 0%, #F4F1E8 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--pine-tint);
+      color: var(--pine);
+      border: 1px solid #C2D3C8;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: "Georgia", "Times New Roman", serif;
+      font-size: clamp(30px, 4vw, 44px);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--pine);
+      letter-spacing: -0.015em;
+      margin-bottom: 16px;
+    }
+
+    .hero-sub {
+      font-size: 17.5px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+      max-width: 580px;
+    }
+
+    .designer-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      padding: 14px 18px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-size: 14px;
+      color: var(--ink);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .designer-strip strong {
+      color: var(--pine);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 9px;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--pine);
+      color: #FAF8F3;
+    }
+
+    .btn-primary:hover {
+      background: var(--pine-mid);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--pine);
+      border: 1.5px solid var(--line);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--pine);
+    }
+
+    .hero-showcase {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-showcase img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 9px;
+      border: 1px solid var(--line-light);
+    }
+
+    .hero-caption {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+      padding: 0 4px;
+    }
+
+    /* Sections */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-sand);
+      border-top: 1px solid var(--line-light);
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .section-header {
+      max-width: 700px;
+      margin-bottom: 36px;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--pine-mid);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: "Georgia", serif;
+      font-size: clamp(26px, 3vw, 34px);
+      font-weight: 700;
+      color: var(--pine);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--muted);
+    }
+
+    /* Portfolio Product Cards */
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 32px;
+    }
+
+    .product-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .product-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: start;
+      gap: 16px 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line-light);
+      margin-bottom: 24px;
+    }
+
+    .product-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      background: var(--pine-tint);
+      color: var(--pine);
+    }
+
+    .product-tag.upcoming {
+      background: var(--bg-sand);
+      color: var(--muted);
+      border: 1px solid var(--line);
+    }
+
+    .product-head h3 {
+      font-family: "Georgia", serif;
+      font-size: 25px;
+      color: var(--pine);
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+
+    .product-meta {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .price-badge {
+      background: var(--pine);
+      color: #FAF8F3;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    .price-badge.free {
+      background: var(--pine-tint);
+      color: var(--pine);
+      border: 1px solid #BCD0C3;
+    }
+
+    .price-badge.soon {
+      background: var(--bg-sand);
+      color: var(--pine-mid);
+      border: 1px solid var(--line);
+    }
+
+    /* Bundle Layout (Mockup + Details + 4-Page Gallery) */
+    .bundle-top {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+
+    .mockup-frame {
+      background: var(--bg-warm);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    .mockup-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 7px;
+      cursor: zoom-in;
+    }
+
+    .spec-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .spec-list li {
+      position: relative;
+      padding-left: 24px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .spec-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--pine);
+      font-weight: 700;
+    }
+
+    .gallery-label {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--pine-mid);
+      margin-bottom: 14px;
+    }
+
+    .gallery-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .page-thumb {
+      background: var(--bg-warm);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .page-thumb:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .page-thumb img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+      border: 1px solid var(--line-light);
+      cursor: zoom-in;
+    }
+
+    .page-thumb figcaption {
+      margin-top: 9px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--pine);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    /* Single Product Split */
+    .single-grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    /* Upcoming 2027 Grid */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .roadmap-item {
+      background: var(--bg-warm);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--pine);
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .roadmap-item h4 {
+      font-family: "Georgia", serif;
+      font-size: 17px;
+      color: var(--pine);
+      margin-bottom: 6px;
+    }
+
+    .roadmap-item p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Design Craft / Originality Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .pillar h3 {
+      font-family: "Georgia", serif;
+      font-size: 19px;
+      color: var(--pine);
+      margin-bottom: 8px;
+    }
+
+    .pillar p {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    /* Contact & Designer Verification */
+    .verification-card {
+      background: var(--pine);
+      color: #FAF8F3;
+      border-radius: 16px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1.08fr;
+      gap: 32px;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .verification-card .section-kicker {
+      color: #B7CCBE;
+    }
+
+    .verification-card h2 {
+      font-family: "Georgia", serif;
+      font-size: 30px;
+      color: #FFFFFF;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .verification-card p {
+      color: #D7E3DB;
+      font-size: 15.5px;
+      line-height: 1.6;
+    }
+
+    .contact-panel {
+      background: rgba(250, 248, 243, 0.10);
+      border: 1px solid rgba(250, 248, 243, 0.25);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .contact-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #BDD1C4;
+    }
+
+    .contact-value {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-value a {
+      color: #FFFFFF;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .contact-value a:hover {
+      color: #D9E8DE;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 28px 0 36px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid var(--line);
+      padding-top: 22px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(20, 32, 26, 0.86);
+      padding: 28px;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 90vh;
+      border-radius: 10px;
+      background: #FFFFFF;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Responsive */
+    @media (max-width: 940px) {
+      .hero-grid,
+      .bundle-top,
+      .single-grid,
+      .verification-card {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .roadmap-grid,
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .container {
+        padding: 0 16px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .product-head {
+        grid-template-columns: 1fr;
+      }
+
+      .price-badge {
+        justify-self: start;
+      }
+
+      .hero {
+        padding: 40px 0 36px;
+      }
+
+      .section {
+        padding: 44px 0;
+      }
+
+      .product-card {
+        padding: 22px 18px;
+      }
+
+      .verification-card {
+        padding: 26px 20px;
+      }
+
+      .gallery-4 {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <div class="brand-mark">CH</div>
+        <div>
+          <span class="brand-name">Calm Home Printables</span>
+          <span class="brand-by">Designer: Sergii Vitrovyi</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#upcoming">2027 Collection</a>
+        <a href="#standards">Design Craft</a>
+        <a class="nav-pill" href="#verification">Contact &amp; Verification</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Original Digital Stationery &amp; Printables</div>
+        <h1>Calm Home Printables — Original Printable Planners, Budget Trackers &amp; Home Organization PDFs</h1>
+        <p class="hero-sub">
+          Minimalist, low-ink printable systems crafted for everyday life, seasonal hosting, simple household budgeting, and mindful habit building. Every worksheet is designed from scratch in crisp US Letter (8.5&times;11 in) format.
+        </p>
+        <div class="designer-strip">
+          <span><strong>Designer:</strong> Sergii Vitrovyi</span>
+          <span><strong>Studio:</strong> Calm Home Printables</span>
+          <span><strong>Format:</strong> Print-Ready PDF (US Letter &amp; A4 Fit)</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#portfolio">View Printable Portfolio</a>
+          <a class="btn btn-secondary" href="#verification">Designer Verification &amp; Contact</a>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <img src="images/cover-mockup.png" alt="Last-Minute Christmas and Holiday Reset Pack 6-Page Printable PDF Bundle Preview" data-zoom />
+        <div class="hero-caption">
+          <span>Featured Release: Holiday Reset Pack (6 Pages)</span>
+          <span>Click any preview to enlarge</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Products Section -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Published Portfolio</div>
+        <h2 class="section-title">Featured Printable PDF Products</h2>
+        <p class="section-desc">
+          Clean layouts with generous handwriting space, structured checklists, and calm warm-neutral tones engineered for effortless home printing.
+        </p>
+      </div>
+
+      <!-- Product 1: 6-Page Bundle -->
+      <article class="product-card">
+        <div class="product-head">
+          <div>
+            <span class="product-tag">Featured Bundle &bull; 6 Printable Pages</span>
+            <h3>1) Last-Minute Christmas &amp; Holiday Reset Pack (6-Page Printable PDF Bundle)</h3>
+            <p class="product-meta">US Letter (8.5&times;11 in) &bull; Instant Digital Download &bull; Low-Ink Minimalist Layout</p>
+          </div>
+          <div class="price-badge">6-Page PDF Bundle</div>
+        </div>
+
+        <div class="bundle-top">
+          <div class="mockup-frame">
+            <img src="images/cover-mockup.png" alt="Last-Minute Christmas and Holiday Reset Pack Cover Mockup" data-zoom />
+          </div>
+          <div>
+            <p>
+              A complete, no-fluff 6-page holiday planning system built to prevent last-minute stress and post-holiday overspending—and bridge smoothly into a clutter-free January 2027.
+            </p>
+            <ul class="spec-list">
+              <li><strong>Page 1 — Cover &amp; Quick Start Guide:</strong> Print instructions for US Letter and A4 scaling plus a 15-minute setup flow.</li>
+              <li><strong>Page 2 — Holiday Budget &amp; Category Planner:</strong> Spending caps across Gifts, Food, Decor &amp; Travel with an actual-expense log.</li>
+              <li><strong>Page 3 — Complete Gift Matrix:</strong> 16-row gift tracker covering recipient, gift idea, store/link, budget vs. actual cost, ordered &amp; wrapped status.</li>
+              <li><strong>Page 4 — Holiday Menu &amp; Smart Grocery List:</strong> 4-part meal plan paired with an aisle-by-aisle grocery checklist.</li>
+              <li><strong>Page 5 — 48-Hour Hosting &amp; Home Prep Timeline:</strong> Structured checklists for 2 days before, 1 day before, and celebration day.</li>
+              <li><strong>Page 6 — After-Christmas Declutter &amp; 2027 Reset:</strong> Post-holiday pack-up checklist, bin restock log, and top 3 January 2027 goals.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="gallery-label">Inside the Pack — Selected Page Previews (Click to Inspect)</div>
+        <div class="gallery-4">
+          <figure class="page-thumb">
+            <img src="images/pack-page-2-budget.png" alt="Page 2: Holiday Budget and Category Planner printable sheet" data-zoom />
+            <figcaption>Page 2: Holiday Budget &amp; Category Planner</figcaption>
+          </figure>
+          <figure class="page-thumb">
+            <img src="images/pack-page-3-gifts.png" alt="Page 3: Complete Gift Matrix printable worksheet" data-zoom />
+            <figcaption>Page 3: Complete Gift Matrix</figcaption>
+          </figure>
+          <figure class="page-thumb">
+            <img src="images/pack-page-4-menu-grocery.png" alt="Page 4: Holiday Menu and Smart Grocery List printable sheet" data-zoom />
+            <figcaption>Page 4: Menu &amp; Smart Grocery List</figcaption>
+          </figure>
+          <figure class="page-thumb">
+            <img src="images/pack-page-6-2027-reset.png" alt="Page 6: After-Christmas Declutter and 2027 Reset Sheet" data-zoom />
+            <figcaption>Page 6: After-Christmas &amp; 2027 Reset</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Product 2: 1-Page Cheat Sheet -->
+      <article class="product-card">
+        <div class="product-head">
+          <div>
+            <span class="product-tag">Single-Sheet Organizer &bull; 1 Printable Page</span>
+            <h3>2) 1-Page Last-Minute Christmas Gift &amp; Budget Cheat Sheet (Printable PDF)</h3>
+            <p class="product-meta">US Letter (8.5&times;11 in) &bull; Single-Sheet Fridge &amp; Clipboard Layout &bull; Lead Magnet</p>
+          </div>
+          <div class="price-badge free">Free Sample Printable</div>
+        </div>
+
+        <div class="single-grid">
+          <figure class="page-thumb">
+            <img src="images/cheat-sheet-preview.png" alt="1-Page Last-Minute Christmas Gift and Budget Cheat Sheet Printable PDF Preview" data-zoom />
+            <figcaption>Full 1-Page Sheet Preview (US Letter)</figcaption>
+          </figure>
+          <div>
+            <p>
+              Designed for busy households who want total clarity on a single piece of paper. Combines essential gift budgeting and 48-hour hosting reminders in one crisp, ink-saving layout.
+            </p>
+            <ul class="spec-list">
+              <li><strong>Holiday Spending Summary Bar:</strong> Dedicated boxes for <em>Total Holiday Budget</em>, <em>Total Spent So Far</em>, and <em>Remaining Budget</em>.</li>
+              <li><strong>12-Row Gift Tracker Table:</strong> Clean handwriting lines for recipient, gift idea, budget cap, and <em>Bought / Wrapped</em> checkboxes.</li>
+              <li><strong>Last-Minute Essentials &amp; Hosting Checklist:</strong> 8 practical checkpoints covering wrapping supplies, backup gifts, groceries, and a 30-minute entryway &amp; bath reset.</li>
+              <li><strong>Consistent Brand Typography:</strong> Warm cream paper tone, deep pine green headers, and accessible high-contrast lines.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 3: Upcoming 2027 Collection -->
+      <article id="upcoming" class="product-card">
+        <div class="product-head">
+          <div>
+            <span class="product-tag upcoming">Roadmap &bull; In Production</span>
+            <h3>3) Upcoming 2027 Collection: 2027 New Year Reset &amp; Budget Binder (In Production)</h3>
+            <p class="product-meta">Scheduled Q1 2027 Release &bull; Coordinated Pine &amp; Warm Beige Printable System</p>
+          </div>
+          <div class="price-badge soon">In Production</div>
+        </div>
+
+        <p>
+          Expanding the Calm Home Printables library for January&ndash;Spring 2027 with cohesive, modular printable bundles designed with the exact same typography, margins, and low-ink print standards:
+        </p>
+
+        <div class="roadmap-grid">
+          <div class="roadmap-item">
+            <h4>2027 New Year Reset &amp; Habit Bundle</h4>
+            <p>2026 reflection pages, 90-day goal action sheets, 30-day habit grids, and morning/evening routine builders.</p>
+          </div>
+          <div class="roadmap-item">
+            <h4>Simple 2027 Budget &amp; Debt Binder</h4>
+            <p>Zero-based monthly budget templates, paycheck planners, no-spend challenges, debt snowball trackers, and sinking funds.</p>
+          </div>
+          <div class="roadmap-item">
+            <h4>Home Reset &amp; Spring Cleaning Kit</h4>
+            <p>30-day room-by-room declutter challenge, pantry/fridge inventory sheets, and seasonal deep-cleaning checklists.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Design Standards Section -->
+  <section id="standards" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Craft &amp; Originality</div>
+        <h2 class="section-title">How Every Printable Is Designed</h2>
+        <p class="section-desc">
+          Every template in the Calm Home Printables catalog is handcrafted by Sergii Vitrovyi with practical print usability first.
+        </p>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar">
+          <h3>100% Original Layouts</h3>
+          <p>Built from scratch with custom HTML/CSS print grids and vector-sharp PDF rendering—no recycled templates or third-party clipart.</p>
+        </div>
+        <div class="pillar">
+          <h3>Tested for Home Printers</h3>
+          <p>Engineered to exact US Letter (8.5&times;11 in) dimensions with generous safe margins and low-ink warm neutral tones that look crisp in color or grayscale.</p>
+        </div>
+        <div class="pillar">
+          <h3>Built for Real Handwriting</h3>
+          <p>Thoughtfully sized rows, clear checkbox spacing, and distraction-free hierarchy so users can print and start organizing in minutes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Designer Verification Section -->
+  <section id="verification" class="section">
+    <div class="container">
+      <div class="verification-card">
+        <div>
+          <div class="section-kicker">Official Portfolio &amp; Ownership</div>
+          <h2>Contact &amp; Designer Verification</h2>
+          <p>
+            This portfolio serves as the official showcase for <strong>Calm Home Printables</strong>, created and maintained by independent designer <strong>Sergii Vitrovyi</strong>. For marketplace verification, licensing inquiries, or custom printable collaborations, please reach out directly via the verified contact channels below.
+          </p>
+        </div>
+
+        <div class="contact-panel">
+          <div class="contact-row">
+            <span class="contact-label">Brand &amp; Designer</span>
+            <span class="contact-value">Calm Home Printables &bull; Sergii Vitrovyi</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Verified Contact Email</span>
+            <span class="contact-value"><a href="mailto:veterstar1967@gmail.com">veterstar1967@gmail.com</a></span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Official Pinterest Profile</span>
+            <span class="contact-value"><a href="https://www.pinterest.com/calmhomeplanners/" target="_blank" rel="noopener noreferrer">https://www.pinterest.com/calmhomeplanners/</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Calm Home Printables &mdash; Designed by Sergii Vitrovyi. All rights reserved.</span>
+      <span>Original Printable PDFs &bull; <a href="mailto:veterstar1967@gmail.com">veterstar1967@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <!-- Simple Image Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged printable preview">
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <script>
+    (function () {
+      var box = document.getElementById("lightbox");
+      var boxImg = document.getElementById("lightbox-img");
+      var thumbs = document.querySelectorAll("[data-zoom]");
+
+      for (var i = 0; i < thumbs.length; i++) {
+        thumbs[i].addEventListener("click", function () {
+          boxImg.src = this.src;
+          boxImg.alt = this.alt;
+          box.classList.add("open");
+        });
+      }
+
+      box.addEventListener("click", function () {
+        box.classList.remove("open");
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") box.classList.remove("open");
+      });
+    })();
+  </script>
+</body>
+</html>
