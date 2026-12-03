@@ -326,6 +326,7 @@
 
     /* Portfolio Product Cards */
     .product-card {
+      scroll-margin-top: 84px;
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius);
@@ -349,7 +350,9 @@
     }
 
     .product-tag {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
       font-size: 11.5px;
       font-weight: 700;
       letter-spacing: 0.08em;
@@ -359,6 +362,34 @@
       margin-bottom: 10px;
       background: var(--pine-tint);
       color: var(--pine);
+    }
+
+    .product-tag.navy {
+      background: #EEF2F7;
+      color: #2B4162;
+      border: 1px solid #C9D1DC;
+    }
+
+    .product-tag.sage {
+      background: #EBF2F2;
+      color: #486665;
+      border: 1px solid #C8D6D6;
+    }
+
+    .swatch-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .swatch-dot.navy {
+      background: #2B4162;
+    }
+
+    .swatch-dot.sage {
+      background: #5E807F;
     }
 
     .product-tag.upcoming {
@@ -388,6 +419,16 @@
       padding: 8px 16px;
       border-radius: 8px;
       white-space: nowrap;
+    }
+
+    .price-badge.navy {
+      background: #2B4162;
+      color: #FFFFFF;
+    }
+
+    .price-badge.sage {
+      background: #5E807F;
+      color: #FFFFFF;
     }
 
     .price-badge.free {
@@ -752,8 +793,9 @@
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#binder-2027">2027 Binder</a>
+        <a href="#debt-savings-pack">Debt &amp; Savings</a>
+        <a href="#spring-cleaning-pack">Spring Cleaning</a>
         <a href="#holiday-pack">Holiday Pack</a>
-        <a href="#standards">Design Craft</a>
         <a class="nav-pill" href="#verification">Contact &amp; Verification</a>
       </nav>
     </div>
@@ -849,12 +891,110 @@
         </div>
       </article>
 
-      <!-- Product 2: 6-Page Holiday Reset Bundle -->
+      <!-- Product 2: Simple Debt Payoff & Savings Challenge Pack -->
+      <article id="debt-savings-pack" class="product-card">
+        <div class="product-head">
+          <div>
+            <span class="product-tag navy"><span class="swatch-dot navy"></span>Slate Navy Collection &bull; 8 Printable Pages</span>
+            <h3>2) Simple Debt Payoff &amp; Savings Challenge Pack (8-Page Printable PDF Bundle)</h3>
+            <p class="product-meta">US Letter (8.5&times;11 in) &bull; Instant Digital Download &bull; Slate Navy &amp; Warm Sand Palette</p>
+          </div>
+          <div class="price-badge navy">8-Page PDF &bull; $5.99</div>
+        </div>
+
+        <div class="bundle-top">
+          <div class="mockup-frame">
+            <img src="images/debt-savings-mockup.png" alt="Simple Debt Payoff and Savings Challenge Pack Cover Mockup" data-zoom />
+          </div>
+          <div>
+            <p>
+              A motivating, spreadsheet-free 8-page financial toolkit in crisp Slate Navy and warm sand accents on pure-white, ink-saving pages—built around visual debt milestones and small, doable cash wins.
+            </p>
+            <ul class="spec-list">
+              <li><strong>Page 1 — Cover &amp; Quick-Start Guide:</strong> US Letter &amp; A4 print setup plus a calm 3-step roadmap to start tackling debt and saving today.</li>
+              <li><strong>Page 2 — Debt Overview &amp; Snowball vs. Avalanche Plan:</strong> 10-row <em>Master Debt Inventory</em>, method selector, extra-payment boosters &amp; 6-month log.</li>
+              <li><strong>Page 3 — Single Debt Payoff Visual Tracker:</strong> 50 numbered milestone blocks (20%&ndash;100% cleared) paired with a payment and balance log.</li>
+              <li><strong>Page 4 — $1,000 Emergency Fund Visual Tracker:</strong> 25 approachable $40 deposit boxes with $200&ndash;$1,000 checkpoints &amp; protection rules.</li>
+              <li><strong>Page 5 — 52-Week Savings Challenge Sheet ($1,378):</strong> $1-to-$52 visual checklist with Q1&ndash;Q4 cumulative milestones ($91, $351, $780, $1,378).</li>
+              <li><strong>Page 6 — 100-Envelope Mini Savings Challenge Grid:</strong> Flexible 10&times;10 grid supporting $500 ($5/sq), $1,000 ($10/sq), $5,050 ($1&ndash;$100), or custom tiers.</li>
+              <li><strong>Page 7 — 30-Day No-Spend Challenge &amp; Trigger Log:</strong> 30-day grid with Green/Red spend rules and an 8-row 48-hour impulse trigger log.</li>
+              <li><strong>Page 8 — Sinking Funds Tracker:</strong> Dedicated 10-segment trackers for <em>Car &amp; Auto</em>, <em>Home</em>, <em>Medical</em>, <em>Holidays</em> &amp; <em>Travel</em> plus monthly plan.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="gallery-label">Inside the Pack — Selected Page Previews (Click to Inspect)</div>
+        <div class="gallery-3">
+          <figure class="page-thumb">
+            <img src="images/debt-savings-page-2-snowball.png" alt="Page 2: Debt Overview and Snowball vs. Avalanche Plan printable sheet" data-zoom />
+            <figcaption>Page 2: Debt Snowball vs. Avalanche</figcaption>
+          </figure>
+          <figure class="page-thumb">
+            <img src="images/debt-savings-page-4-emergency.png" alt="Page 4: $1,000 Emergency Fund Visual Tracker printable sheet" data-zoom />
+            <figcaption>Page 4: $1,000 Emergency Fund Tracker</figcaption>
+          </figure>
+          <figure class="page-thumb">
+            <img src="images/debt-savings-page-6-envelope.png" alt="Page 6: 100-Envelope Mini Savings Challenge printable grid" data-zoom />
+            <figcaption>Page 6: 100-Envelope Savings Grid</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Product 3: Spring Cleaning & Whole-Home Declutter Pack -->
+      <article id="spring-cleaning-pack" class="product-card">
+        <div class="product-head">
+          <div>
+            <span class="product-tag sage"><span class="swatch-dot sage"></span>Eucalyptus Sage Collection &bull; 8 Printable Pages</span>
+            <h3>3) Spring Cleaning &amp; Whole-Home Declutter Pack (8-Page Printable PDF Bundle)</h3>
+            <p class="product-meta">US Letter (8.5&times;11 in) &bull; Instant Digital Download &bull; Eucalyptus Sage &amp; Soft Blue-Gray Palette</p>
+          </div>
+          <div class="price-badge sage">8-Page PDF &bull; $6.99</div>
+        </div>
+
+        <div class="bundle-top">
+          <div class="mockup-frame">
+            <img src="images/spring-cleaning-mockup.png" alt="Spring Cleaning and Whole-Home Declutter Pack Cover Mockup" data-zoom />
+          </div>
+          <div>
+            <p>
+              Refresh every room without losing your weekends! Styled in fresh eucalyptus sage and soft blue-gray on pure-white, ink-saving pages for calm 15-minute daily wins and thorough room-by-room decluttering.
+            </p>
+            <ul class="spec-list">
+              <li><strong>Page 1 — Cover &amp; Quick-Start Guide:</strong> US Letter &amp; A4 print setup plus a calm 15-minute timer &amp; 4-box action method.</li>
+              <li><strong>Page 2 — 30-Day 15-Minute Spring Cleaning Challenge:</strong> 30 bite-sized daily tasks with checkboxes to refresh your entire home in one month.</li>
+              <li><strong>Page 3 — Kitchen, Fridge &amp; Pantry Deep Clean:</strong> Checklists for <em>Fridge &amp; Freezer</em>, <em>Pantry &amp; Dry Goods</em>, <em>Oven &amp; Stovetop</em>, and <em>Cabinets &amp; Floors</em>.</li>
+              <li><strong>Page 4 — Living Room, Entryway &amp; Dining Refresh:</strong> Covers <em>Mudroom</em>, <em>Seating</em>, <em>Windows &amp; Blinds</em>, and <em>Dining Surfaces</em>.</li>
+              <li><strong>Page 5 — Bedrooms, Closets &amp; Wardrobe Declutter:</strong> Includes <em>Bedroom Deep Clean</em>, <em>Winter-to-Spring Swap</em>, <em>4-Question Closet Edit</em> &amp; <em>Drawers</em>.</li>
+              <li><strong>Page 6 — Bathrooms &amp; Laundry Room Deep Clean:</strong> Tasks for <em>Shower &amp; Grout</em>, <em>Vanity Purge</em>, <em>Laundry Machines</em> &amp; <em>Linen Closet</em>.</li>
+              <li><strong>Page 7 — Keep / Donate / Sell / Trash Tracker:</strong> 4 summary tally boxes plus a 17-row <em>Master Sorting &amp; Action Log</em> with drop-off deadline.</li>
+              <li><strong>Page 8 — Cleaning Supplies &amp; Seasonal Maintenance:</strong> 3-part <em>Caddy Inventory</em> paired with indoor safety &amp; patio/exterior checks.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="gallery-label">Inside the Pack — Selected Page Previews (Click to Inspect)</div>
+        <div class="gallery-3">
+          <figure class="page-thumb">
+            <img src="images/spring-cleaning-page-2-challenge.png" alt="Page 2: 30-Day 15-Minute Spring Cleaning Challenge grid" data-zoom />
+            <figcaption>Page 2: 30-Day 15-Minute Challenge</figcaption>
+          </figure>
+          <figure class="page-thumb">
+            <img src="images/spring-cleaning-page-3-kitchen.png" alt="Page 3: Kitchen, Fridge and Pantry Deep Clean checklist" data-zoom />
+            <figcaption>Page 3: Kitchen, Fridge &amp; Pantry</figcaption>
+          </figure>
+          <figure class="page-thumb">
+            <img src="images/spring-cleaning-page-7-declutter.png" alt="Page 7: Keep, Donate, Sell, Trash Declutter Tracker" data-zoom />
+            <figcaption>Page 7: 4-Box Declutter Tracker</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Product 4: 6-Page Holiday Reset Bundle -->
       <article id="holiday-pack" class="product-card">
         <div class="product-head">
           <div>
             <span class="product-tag">Seasonal Bundle &bull; 6 Printable Pages</span>
-            <h3>2) Last-Minute Christmas &amp; Holiday Reset Pack (6-Page Printable PDF Bundle)</h3>
+            <h3>4) Last-Minute Christmas &amp; Holiday Reset Pack (6-Page Printable PDF Bundle)</h3>
             <p class="product-meta">US Letter (8.5&times;11 in) &bull; Instant Digital Download &bull; Low-Ink Minimalist Layout</p>
           </div>
           <div class="price-badge">6-Page PDF &bull; $4.99</div>
@@ -900,12 +1040,12 @@
         </div>
       </article>
 
-      <!-- Product 3: 1-Page Cheat Sheet -->
+      <!-- Product 5: 1-Page Cheat Sheet -->
       <article id="cheat-sheet" class="product-card">
         <div class="product-head">
           <div>
             <span class="product-tag">Single-Sheet Organizer &bull; 1 Printable Page</span>
-            <h3>3) 1-Page Last-Minute Christmas Gift &amp; Budget Cheat Sheet (Printable PDF)</h3>
+            <h3>5) 1-Page Last-Minute Christmas Gift &amp; Budget Cheat Sheet (Printable PDF)</h3>
             <p class="product-meta">US Letter (8.5&times;11 in) &bull; Single-Sheet Fridge &amp; Clipboard Layout &bull; Lead Magnet</p>
           </div>
           <div class="price-badge free">Free Sample Printable</div>
