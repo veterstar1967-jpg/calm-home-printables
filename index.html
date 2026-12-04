@@ -4,7 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Calm Home Printables — Original Printable Planners &amp; Budget Trackers by Sergii Vitrovyi</title>
-  <meta name="description" content="Official portfolio of Calm Home Printables by independent designer Sergii Vitrovyi. Original printable planners, simple budget trackers, seasonal checklists, and home reset PDFs." />
+  <meta name="description" content="Official portfolio and storefront of Calm Home Printables by independent designer Sergii Vitrovyi. Original printable planners, simple budget trackers, seasonal checklists, and home reset PDFs." />
+  <link rel="canonical" href="https://calmhomeprintables.store/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://calmhomeprintables.store/" />
+  <meta property="og:title" content="Calm Home Printables — Original Printable Planners &amp; Budget Trackers by Sergii Vitrovyi" />
+  <meta property="og:description" content="Official portfolio and storefront of Calm Home Printables by independent designer Sergii Vitrovyi. Original printable planners, simple budget trackers, seasonal checklists, and home reset PDFs." />
   <style>
     :root {
       --bg-warm: #FAF8F3;
@@ -49,7 +54,8 @@
     .gallery-3 > *,
     .gallery-4 > *,
     .roadmap-grid > *,
-    .pillars-grid > * {
+    .pillars-grid > *,
+    .policies-grid > * {
       min-width: 0;
     }
 
@@ -678,9 +684,56 @@
       color: #D9E8DE;
     }
 
+    /* Legal & Policies */
+    #policies {
+      scroll-margin-top: 72px;
+    }
+
+    .policies-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .policy-card {
+      scroll-margin-top: 84px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 26px 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .policy-card h3 {
+      font-family: "Georgia", serif;
+      font-size: 20px;
+      color: var(--pine);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .policy-card p {
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .policy-card p strong {
+      color: var(--ink);
+    }
+
+    .policy-meta {
+      margin-top: 22px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
     /* Footer */
     .site-footer {
-      padding: 28px 0 36px;
+      padding: 28px 0 34px;
       font-size: 13.5px;
       color: var(--muted);
     }
@@ -690,9 +743,25 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      border-top: 1px solid var(--line);
-      padding-top: 22px;
+      gap: 12px 24px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 18px;
+    }
+
+    .footer-inner a {
+      color: var(--pine);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-inner a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
     /* Lightbox */
@@ -735,7 +804,8 @@
 
       .gallery-3,
       .roadmap-grid,
-      .pillars-grid {
+      .pillars-grid,
+      .policies-grid {
         grid-template-columns: 1fr;
       }
     }
@@ -796,6 +866,7 @@
         <a href="#debt-savings-pack">Debt &amp; Savings</a>
         <a href="#spring-cleaning-pack">Spring Cleaning</a>
         <a href="#holiday-pack">Holiday Pack</a>
+        <a href="#policies">Policies</a>
         <a class="nav-pill" href="#verification">Contact &amp; Verification</a>
       </nav>
     </div>
@@ -1117,6 +1188,10 @@
             <span class="contact-value">Calm Home Printables &bull; Sergii Vitrovyi</span>
           </div>
           <div class="contact-row">
+            <span class="contact-label">Official Website</span>
+            <span class="contact-value"><a href="https://calmhomeprintables.store/">https://calmhomeprintables.store/</a></span>
+          </div>
+          <div class="contact-row">
             <span class="contact-label">Verified Contact Email</span>
             <span class="contact-value"><a href="mailto:veterstar1967@gmail.com">veterstar1967@gmail.com</a></span>
           </div>
@@ -1129,11 +1204,74 @@
     </div>
   </section>
 
+  <!-- Legal & Policies Section -->
+  <section id="policies" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Storefront Transparency</div>
+        <h2 class="section-title">Legal &amp; Policies</h2>
+        <p class="section-desc">
+          Clear, standard policies for digital printable PDFs sold by <strong>Calm Home Printables</strong> (operated by <strong>Sergii Vitrovyi</strong>). Support contact: <a href="mailto:veterstar1967@gmail.com">veterstar1967@gmail.com</a>.
+        </p>
+      </div>
+
+      <div class="policies-grid">
+        <article id="refund-policy" class="policy-card">
+          <h3>Refund Policy</h3>
+          <p>
+            <strong>Instant Digital Delivery:</strong> All items are downloadable PDF printables delivered electronically right after purchase. No physical products are shipped.
+          </p>
+          <p>
+            <strong>Non-Refundable Once Downloaded:</strong> Due to the nature of instant digital downloads, all sales are final and non-refundable once the PDF file has been downloaded or accessed.
+          </p>
+          <p>
+            <strong>Friendly File Support:</strong> If you run into a corrupted download, missing page, or duplicate charge, email <a href="mailto:veterstar1967@gmail.com">veterstar1967@gmail.com</a> within 14 days with your order details and we will gladly send fresh working files or help resolve the issue.
+          </p>
+        </article>
+
+        <article id="terms-of-service" class="policy-card">
+          <h3>Terms of Service</h3>
+          <p>
+            <strong>Storefront Operator:</strong> <a href="https://calmhomeprintables.store/">calmhomeprintables.store</a> is operated by independent designer Sergii Vitrovyi under the brand Calm Home Printables.
+          </p>
+          <p>
+            <strong>Personal Use License:</strong> Every digital PDF download includes a non-exclusive license for <strong>personal, non-commercial household use only</strong>. You may print unlimited copies for your own home and family.
+          </p>
+          <p>
+            <strong>Restrictions:</strong> You may not resell, redistribute, share publicly, upload to file-sharing sites, or use our layouts or artwork for commercial purposes. All designs remain the copyright of Sergii Vitrovyi.
+          </p>
+        </article>
+
+        <article id="privacy-policy" class="policy-card">
+          <h3>Privacy Policy</h3>
+          <p>
+            <strong>Minimal Static Storefront:</strong> This website is a minimal static storefront. We do not use invasive third-party advertising trackers, behavioral profiling, or user accounts, and we never sell or rent personal data.
+          </p>
+          <p>
+            <strong>Payments via Creem (Merchant of Record):</strong> All checkout, billing, tax handling, and payment card data is securely processed by our Merchant of Record, <strong>Creem</strong>. Calm Home Printables does not collect or store your payment card details.
+          </p>
+          <p>
+            <strong>Customer Support Emails:</strong> When you contact <a href="mailto:veterstar1967@gmail.com">veterstar1967@gmail.com</a>, your email address and message are used solely to assist with your inquiry.
+          </p>
+        </article>
+      </div>
+
+      <p class="policy-meta">
+        Last updated: December 2026 &bull; Operated by Sergii Vitrovyi &bull; <a href="https://calmhomeprintables.store/">https://calmhomeprintables.store/</a>
+      </p>
+    </div>
+  </section>
+
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Calm Home Printables &mdash; Designed by Sergii Vitrovyi. All rights reserved.</span>
-      <span>Original Printable PDFs &bull; <a href="mailto:veterstar1967@gmail.com">veterstar1967@gmail.com</a></span>
+      <span>&copy; 2026 <a href="https://calmhomeprintables.store/">Calm Home Printables</a> &mdash; Operated by Sergii Vitrovyi. All rights reserved.</span>
+      <nav class="footer-links" aria-label="Legal and Support Links">
+        <a href="#refund-policy">Refund Policy</a>
+        <a href="#terms-of-service">Terms of Service</a>
+        <a href="#privacy-policy">Privacy Policy</a>
+        <a href="mailto:veterstar1967@gmail.com">veterstar1967@gmail.com</a>
+      </nav>
     </div>
   </footer>
 
